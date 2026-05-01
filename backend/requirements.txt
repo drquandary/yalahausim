@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+gdm-concordia
+google-generativeai
+numpy

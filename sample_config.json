@@ -1,0 +1,33 @@
+{
+  "tick": 0,
+  "environment": {
+    "season": "dry",
+    "wetland_radius": 8
+  },
+  "agents": [
+    {
+      "id": "agent_alpha",
+      "name": "Kukulkan",
+      "x": 2,
+      "y": 2,
+      "health": 100,
+      "action": "surveying"
+    },
+    {
+      "id": "agent_beta",
+      "name": "Itzamna",
+      "x": 18,
+      "y": 18,
+      "health": 80,
+      "action": "building"
+    },
+    {
+      "id": "agent_gamma",
+      "name": "Kinich Ahau",
+      "x": 10,
+      "y": 10,
+      "health": 40,
+      "action": "resting near cenote"
+    }
+  ]
+}

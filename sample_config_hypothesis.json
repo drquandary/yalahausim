@@ -1,0 +1,87 @@
+{
+  "tick": 0,
+  "environment": {
+    "season": "wet",
+    "precipitation": 100
+  },
+  "agents": [
+    {
+      "id": "agent_swidden_1",
+      "name": "Balam (Swidden)",
+      "x": 3,
+      "y": 3,
+      "health": 100,
+      "action": "farming",
+      "inventory": { "periphyton": 0, "rock": 0 },
+      "strategy": "swidden",
+      "calories_produced": 0,
+      "plot_x": 3,
+      "plot_y": 3
+    },
+    {
+      "id": "agent_swidden_2",
+      "name": "Ixchel (Swidden)",
+      "x": 3,
+      "y": 18,
+      "health": 100,
+      "action": "farming",
+      "inventory": { "periphyton": 0, "rock": 0 },
+      "strategy": "swidden",
+      "calories_produced": 0,
+      "plot_x": 3,
+      "plot_y": 18
+    },
+    {
+      "id": "agent_swidden_3",
+      "name": "Kinich (Swidden)",
+      "x": 18,
+      "y": 3,
+      "health": 100,
+      "action": "farming",
+      "inventory": { "periphyton": 0, "rock": 0 },
+      "strategy": "swidden",
+      "calories_produced": 0,
+      "plot_x": 18,
+      "plot_y": 3
+    },
+    {
+      "id": "agent_peri_1",
+      "name": "Zac (Periphyton)",
+      "x": 8,
+      "y": 12,
+      "health": 100,
+      "action": "farming",
+      "inventory": { "periphyton": 5, "rock": 0 },
+      "strategy": "periphyton",
+      "calories_produced": 0,
+      "plot_x": 8,
+      "plot_y": 12
+    },
+    {
+      "id": "agent_peri_2",
+      "name": "Chaac (Periphyton)",
+      "x": 12,
+      "y": 8,
+      "health": 100,
+      "action": "farming",
+      "inventory": { "periphyton": 5, "rock": 0 },
+      "strategy": "periphyton",
+      "calories_produced": 0,
+      "plot_x": 12,
+      "plot_y": 8
+    },
+    {
+      "id": "agent_peri_3",
+      "name": "Apuch (Periphyton)",
+      "x": 14,
+      "y": 16,
+      "health": 100,
+      "action": "farming",
+      "inventory": { "periphyton": 5, "rock": 0 },
+      "strategy": "periphyton",
+      "calories_produced": 0,
+      "plot_x": 14,
+      "plot_y": 16
+    }
+  ]
+}
